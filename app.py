@@ -1,7 +1,7 @@
 """
-Engineering Copilot Web Application
+Nexus Real-Time Engineering System
 
-Flask-based web interface for engineering calculations and design assistance.
+Flask-based real-time analysis engine for engineering design.
 """
 
 from flask import Flask, render_template, request, jsonify
@@ -228,6 +228,6 @@ def recommend_material():
 
 
 if __name__ == '__main__':
-    print("🚀 Engineering Copilot starting...")
-    print("📊 Open http://localhost:5000 in your browser")
+    print("🚀 Nexus Real-Time Engine starting...")
+    print("📊 Dashboard available at http://localhost:5000")
     app.run(debug=True, host='0.0.0.0', port=5000)
